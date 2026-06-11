@@ -1,0 +1,34 @@
+# Sveltia CMS — konfigurace administrace (public/admin/config.yml)
+# index.html odkazuje SELF-HOSTED ./sveltia-cms.js (npm závislost + sync-cms skript),
+# nikdy CDN bez SRI. Pro přihlášení nasadit OAuth proxy (šablona sveltia-cms-auth).
+backend:
+  name: github
+  repo: ORGANIZACE/REPO # doplnit po založení
+  branch: main
+
+media_folder: src/assets/media
+public_folder: ../../assets/media
+
+locale: cs # jazyk administrace dle webu
+
+collections:
+  # Kolekce 1:1 dle src/content.config.ts — pole, enum hodnoty i defaulty musí sedět!
+  - name: entity
+    label: TODO (např. Nemovitosti)
+    label_singular: TODO
+    folder: src/content/entity
+    create: true
+    identifier_field: nazev
+    fields:
+      - { name: nazev, label: Název, widget: string }
+      - name: stav
+        label: Stav
+        widget: select
+        options:
+          - { value: TODO-stav-1, label: TODO }
+      - { name: cena, label: Cena, widget: number, required: false }
+      - { name: galerie, label: Fotogalerie, widget: image, multiple: true, required: false }
+      - { name: datum, label: Datum, widget: datetime, format: 'YYYY-MM-DD' }
+      - { name: seoTitle, label: 'SEO: titulek', widget: string, required: false }
+      - { name: seoDescription, label: 'SEO: popis', widget: text, required: false }
+      - { name: body, label: Popis, widget: markdown }

@@ -1,0 +1,7 @@
+# Redirecty starých sitemap (Yoast používá podtržítko) na novou — Search Console
+# má staré URL zaregistrované. Doplnit i případné 301 pro změněné slugy
+# (cíl je ale 0 změněných slugů — URL se zachovávají 1:1).
+/sitemap_index.xml /sitemap-index.xml 301
+/post-sitemap.xml /sitemap-index.xml 301
+/page-sitemap.xml /sitemap-index.xml 301
+/category-sitemap.xml /sitemap-index.xml 301

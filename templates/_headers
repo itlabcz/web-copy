@@ -1,0 +1,5 @@
+# Ukázková doména *.pages.dev se NESMÍ indexovat (duplicita vůči ostrému webu
+# by poškodila jeho SEO). Pravidlo je scopované na pages.dev host — produkční
+# doména ho nezdědí, po ostrém spuštění není potřeba nic mazat.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex

@@ -1,0 +1,33 @@
+/* Design tokeny — VYPLNIT z brand extrakce (web-brand-extraktor).
+   Hodnoty MUSÍ pocházet z konečné kaskády starého webu, ne z defaultů builderu.
+   Veškeré barvy/typografie v projektu výhradně přes var(--…). */
+:root {
+  /* ===== Barvy — neutrální jádro ===== */
+  --color-text: #TODO;        /* běžný text */
+  --color-headings: #TODO;    /* nadpisy */
+  --color-accent: #TODO;      /* odkazy, hovery, ikony */
+  --color-bg: #ffffff;
+  --color-bg-soft: #TODO;     /* sekundární pozadí (pásy, pole formulářů) */
+  --color-header-bg: #TODO;
+
+  /* ===== Barvy — akcenty (stavové štítky, CTA, brand) ===== */
+  /* --color-status-…: #TODO; */
+
+  /* ===== Typografie ===== */
+  --font-family: 'TODO', system-ui, sans-serif; /* self-host přes @fontsource, latin + latin-ext! */
+  /* škála: clamp(mobil, vw, desktop) dle responzivních variant starého webu */
+  --fs-hero: clamp(TODOpx, TODOvw, TODOpx);
+  --fs-section: clamp(TODOpx, TODOvw, TODOpx);
+  --fs-body: TODOpx;
+  --lh-heading: 1.2;
+  --lh-body: 1.7;
+
+  /* ===== Layout ===== */
+  --container-max: TODOpx;
+  --container-width: TODO%;
+  --section-pad: TODOpx;
+
+  /* ===== Detaily (rádiusy, stíny, oddělovače) ===== */
+  --radius: TODOpx;
+  --shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

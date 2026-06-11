@@ -1,0 +1,21 @@
+{
+  "name": "NAZEV-PROJEKTU",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "sync-cms": "cp node_modules/@sveltia/cms/dist/sveltia-cms.js public/admin/sveltia-cms.js",
+    "predev": "npm run sync-cms",
+    "prebuild": "npm run sync-cms",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "deploy": "npm run build && npx -y wrangler pages deploy dist --project-name=NAZEV-PROJEKTU"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.4.0",
+    "@fontsource/open-sans": "^5.2.5",
+    "@sveltia/cms": "^0.105.0",
+    "astro": "^5.8.0"
+  }
+}
